@@ -1,6 +1,6 @@
 from flask import Flask, render_template, request, jsonify
 import os
-from parser.parser import parse_resume
+from parser.sections import parse_resume
 
 app = Flask(__name__)
 app.config["UPLOAD_FOLDER"] = "uploads"

@@ -1,5 +1,9 @@
 def normalize(text):
-    text = text.lower()
-    text = text.replace("•", " ")
-    text = " ".join(text.split())
-    return text
+    lines = text.split('\n')
+    normalized_lines = []
+    for line in lines:
+        line = line.lower()
+        line = line.replace("•", " ")
+        line = " ".join(line.split())
+        normalized_lines.append(line)
+    return '\n'.join(normalized_lines)
